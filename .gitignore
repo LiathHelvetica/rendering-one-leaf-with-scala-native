@@ -1,0 +1,10 @@
+project/target
+project/project
+target
+.bsp
+.bloop
+.claude
+.mcp.json
+.metals
+
+notes
