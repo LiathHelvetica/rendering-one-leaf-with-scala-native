@@ -6,7 +6,7 @@ The algorithm is implemented in Scala Native and Raylib with auto-generated bind
 
 It was done for the first Guild Engineering Papers Hackathon at Zalando
 
-I'm planning on turning this project into a blog post one day, there's a number of cool things going on here 
+I'm planning on turning this project into a blog post one day, there's a number of cool things going on here
 
 ![outcome image](assets/get_attachment_url.png)
 
